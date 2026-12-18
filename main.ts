@@ -2,18 +2,16 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /*
- * Technique: the gentle-tap logout.
- * The reporter treats politeness as a patch: they keep tapping
- * "Log Out", get logged out, and their only debugging step is
- * tapping it more gently — as if the button were startled.
- * The blunder needs no tech knowledge to see, the reporter
- * plainly never notices it, and the turn lands on the last
- * two words: "really gently".
- * One sentence, 92 characters, no setup and no explanation:
- * the subject line convicts its own reporter.
+ * Technique: destructive testing, escalated to the irreplaceable.
+ * Changed hinge from v1 (gentle-tap logout, 39.03%): the reporter
+ * did not stumble into the blunder, they methodically worked up
+ * to it — 47 delete tests, culminating in the only copy of the
+ * payroll spreadsheet for 214 people. The confession is the joke,
+ * the two specific numbers make it picturable, and the deadpan
+ * verdict lands in the last two words: "It works."
  */
 const line: string =
-  "Bug: the app logs me out every time I tap Log Out, even when I tap it really, really gently.";
+  "Bug: I tested the delete button 47 times, working my way up to the only copy of the payroll spreadsheet for 214 people. It works.";
 
 const outputDir: string = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
